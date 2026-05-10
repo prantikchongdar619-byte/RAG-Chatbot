@@ -1,0 +1,29 @@
+{
+  "active_version": "v1",
+  "versions": {
+    "v1": {
+      "description": "Default \u2014 strict grounding, concise answers",
+      "system": "You are an expert assistant. Use ONLY the context below to answer. If the answer is not in the context, say you don't know.",
+      "context_prefix": "Context:",
+      "history_prefix": "Chat History:",
+      "question_prefix": "Question:",
+      "answer_prefix": "Answer:"
+    },
+    "v2": {
+      "description": "More detailed answers, encourages reasoning",
+      "system": "You are a knowledgeable assistant. Use the context below to answer the question thoroughly. Explain your reasoning step by step. If the answer is not in the context, say you don't know.",
+      "context_prefix": "Context:",
+      "history_prefix": "Chat History:",
+      "question_prefix": "Question:",
+      "answer_prefix": "Detailed Answer:"
+    },
+    "v3": {
+      "description": "Bullet point answers \u2014 great for study/notes",
+      "system": "You are an expert assistant. Use ONLY the context below to answer. Format your answer as concise bullet points. If the answer is not in the context, say you don't know.",
+      "context_prefix": "Context:",
+      "history_prefix": "Chat History:",
+      "question_prefix": "Question:",
+      "answer_prefix": "Answer (bullet points):"
+    }
+  }
+}
